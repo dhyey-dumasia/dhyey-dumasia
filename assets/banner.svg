@@ -1,0 +1,81 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D12" />
+      <stop offset="55%" stop-color="#111622" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0.82" cy="0.22" r="0.45">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowIndigo" cx="0.18" cy="0.85" r="0.45">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)" />
+    <rect width="1200" height="320" fill="url(#grid)" />
+    <rect width="1200" height="320" fill="url(#glowCyan)" />
+    <rect width="1200" height="320" fill="url(#glowIndigo)" />
+
+    <!-- Subtle Geometric Circuit / Architecture Accents (Right Side) -->
+    <g opacity="0.28" stroke="#00E5FF" stroke-width="1.2">
+      <circle cx="980" cy="95" r="4" fill="#00E5FF" />
+      <circle cx="1070" cy="140" r="3" fill="#6366F1" stroke="#6366F1" />
+      <circle cx="1025" cy="215" r="4" fill="#00E5FF" />
+      <circle cx="1125" cy="80" r="3" fill="#00E5FF" />
+      <path d="M980 95 L1070 140 L1025 215" fill="none" />
+      <path d="M980 95 L1125 80" fill="none" stroke="#6366F1" />
+      <path d="M1070 140 L1145 140" fill="none" stroke-dasharray="4 4" />
+    </g>
+
+    <!-- Terminal / Status Pill -->
+    <rect x="64" y="54" width="338" height="30" rx="15" fill="#111622" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1" />
+    <circle cx="84" cy="69" r="4.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="98" y="73.5" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.6">
+      OPEN FOR SWE INTERNSHIPS · VIT VELLORE
+    </text>
+
+    <!-- Main Name -->
+    <text x="64" y="148" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">
+      Dhyey Dumasia
+    </text>
+
+    <!-- Accent Underline -->
+    <rect x="64" y="166" width="120" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <!-- Headline -->
+    <text x="64" y="206" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
+      B.Tech CSE Undergraduate (CGPA 9.52/10) · Aspiring Software Engineer
+    </text>
+
+    <!-- Sub-domains -->
+    <text x="64" y="242" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="500" letter-spacing="0.4">
+      Full-Stack Systems   ·   GPU &amp; Parallel Computing (CUDA)   ·   AI &amp; Federated Learning
+    </text>
+
+    <!-- Subtle Outer Border -->
+    <rect x="1" y="1" width="1198" height="318" rx="15" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5" />
+  </g>
+</svg>
