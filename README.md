@@ -79,7 +79,7 @@ I am a **Computer Science and Engineering undergraduate** at **Vellore Institute
   - Implemented a **Structure-of-Arrays (SoA)** memory layout (`LogSoA`) for coalesced global memory reads across CUDA warps.
   - Built parallel CUDA reduction kernels (`analyzeLogsKernel`) using atomic operations to aggregate error counts, warning counts, and response-time sums concurrently.
   - Added automatic format detection across four real-world log formats: **Apache**, **Hadoop/HDFS**, **Linux Syslog**, and generic application logs.
-  - Evaluated on **10 million log entries** in **~15 ms** (~383 million log lines/sec reported throughput).
+  - Processed 10 million log entries with approximately 15 ms of CUDA kernel execution time, achieving an overall throughput of approximately 383 million log lines per second, including host-device data transfer overhead.
 - **Stack:** `C++17` · `CUDA` · `Python` · `CMake`
 
 ---
