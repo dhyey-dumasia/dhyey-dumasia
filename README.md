@@ -25,71 +25,47 @@ I am a **Computer Science and Engineering undergraduate** at **Vellore Institute
 
 ## Technical Skills
 
-<table>
-  <tr>
-    <td width="240"><strong>Programming Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/C-0F172A?style=flat-square&logo=c&logoColor=00E5FF" alt="C" />
-      <img src="https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=00E5FF" alt="C++" />
-      <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=00E5FF" alt="Java" />
-      <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=00E5FF" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=00E5FF" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=00E5FF" alt="TypeScript" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend Development</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/React.js-0F172A?style=flat-square&logo=react&logoColor=00E5FF" alt="React.js" />
-      <img src="https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=00E5FF" alt="Vite" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=00E5FF" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=00E5FF" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=00E5FF" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend Development</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=00E5FF" alt="Node.js" />
-      <img src="https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=00E5FF" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=00E5FF" alt="Streamlit" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Databases</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=00E5FF" alt="MySQL" />
-      <img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=00E5FF" alt="SQL" />
-      <img src="https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=00E5FF" alt="SQLite" />
-      <img src="https://img.shields.io/badge/Schema_Design-0F172A?style=flat-square&logo=databricks&logoColor=00E5FF" alt="Schema Design" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Developer Tools &amp; DevOps</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=00E5FF" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=00E5FF" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Jenkins_(CI%2FCD)-0F172A?style=flat-square&logo=jenkins&logoColor=00E5FF" alt="Jenkins CI/CD" />
-      <img src="https://img.shields.io/badge/Maven-0F172A?style=flat-square&logo=apachemaven&logoColor=00E5FF" alt="Maven" />
-      <img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=00E5FF" alt="Linux" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Parallel Computing &amp; AI</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/CUDA-0F172A?style=flat-square&logo=nvidia&logoColor=00E5FF" alt="CUDA" />
-      <img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=00E5FF" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=00E5FF" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Federated_Learning-0F172A?style=flat-square&logo=tensorflow&logoColor=00E5FF" alt="Federated Learning" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Core CS Fundamentals</strong></td>
-    <td>
-      <code>Data Structures &amp; Algorithms</code> · <code>Object-Oriented Programming</code> · <code>Operating Systems</code> · <code>Computer Networks</code> · <code>Database Management Systems</code> · <code>Systems Programming</code>
-    </td>
-  </tr>
-</table>
+**Programming Languages**<br />
+<img src="https://img.shields.io/badge/C-0F172A?style=flat-square&logo=c&logoColor=00E5FF" alt="C" />
+<img src="https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=00E5FF" alt="C++" />
+<img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=00E5FF" alt="Java" />
+<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=00E5FF" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=00E5FF" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=00E5FF" alt="TypeScript" />
+
+**Frontend Development**<br />
+<img src="https://img.shields.io/badge/React.js-0F172A?style=flat-square&logo=react&logoColor=00E5FF" alt="React.js" />
+<img src="https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=00E5FF" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=00E5FF" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=00E5FF" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=00E5FF" alt="CSS3" />
+
+**Backend Development**<br />
+<img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=00E5FF" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=00E5FF" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=00E5FF" alt="Streamlit" />
+
+**Databases**<br />
+<img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=00E5FF" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=00E5FF" alt="SQL" />
+<img src="https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=00E5FF" alt="SQLite" />
+<img src="https://img.shields.io/badge/Schema_Design-0F172A?style=flat-square&logo=databricks&logoColor=00E5FF" alt="Schema Design" />
+
+**Developer Tools & DevOps**<br />
+<img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=00E5FF" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=00E5FF" alt="GitHub" />
+<img src="https://img.shields.io/badge/Jenkins_(CI%2FCD)-0F172A?style=flat-square&logo=jenkins&logoColor=00E5FF" alt="Jenkins CI/CD" />
+<img src="https://img.shields.io/badge/Maven-0F172A?style=flat-square&logo=apachemaven&logoColor=00E5FF" alt="Maven" />
+<img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=00E5FF" alt="Linux" />
+
+**Parallel Computing & AI**<br />
+<img src="https://img.shields.io/badge/CUDA-0F172A?style=flat-square&logo=nvidia&logoColor=00E5FF" alt="CUDA" />
+<img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=00E5FF" alt="PyTorch" />
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=00E5FF" alt="NumPy" />
+<img src="https://img.shields.io/badge/Federated_Learning-0F172A?style=flat-square&logo=tensorflow&logoColor=00E5FF" alt="Federated Learning" />
+
+**Core Computer Science Fundamentals**<br />
+`Data Structures & Algorithms` · `Object-Oriented Programming` · `Operating Systems` · `Computer Networks` · `Database Management Systems` · `Systems Programming`
 
 ---
 
@@ -159,10 +135,10 @@ I am a **Computer Science and Engineering undergraduate** at **Vellore Institute
 <div align="center">
 
 <a href="https://github.com/dhyey-dumasia">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=dhyey-dumasia&show_icons=true&bg_color=0B0D12&title_color=00E5FF&text_color=E2E8F0&icon_color=00E5FF&border_color=1E293B&hide_border=false" alt="Dhyey Dumasia's GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dhyey-dumasia&theme=tokyonight" alt="Dhyey Dumasia's GitHub Stats" />
 </a>
 <a href="https://github.com/dhyey-dumasia">
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhyey-dumasia&layout=compact&langs_count=6&bg_color=0B0D12&title_color=00E5FF&text_color=E2E8F0&border_color=1E293B&hide_border=false" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dhyey-dumasia&theme=tokyonight" alt="Top Languages" />
 </a>
 
 <br />
@@ -174,7 +150,7 @@ I am a **Computer Science and Engineering undergraduate** at **Vellore Institute
 <br />
 
 <a href="https://github.com/dhyey-dumasia">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhyey-dumasia&bg_color=0B0D12&color=94A3B8&line=00E5FF&point=F8FAFC&area=true&area_color=00E5FF&border_color=1E293B&hide_border=false" alt="Contribution Activity Graph" width="96%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhyey-dumasia&theme=tokyonight" alt="Contribution Activity Summary" width="96%" />
 </a>
 
 <br />
